@@ -13,8 +13,6 @@
  * }} SortOpts<T>
  */
 
-
-
 /**
  * @template T
  * @typedef {(array: T[], opts: SortOpts<T>) => T[]} Sort<T>
@@ -77,20 +75,5 @@ const defaultOpts = {
 function cleanOpts (...opts) {
   return Object.assign({}, defaultOpts, ...opts)
 }
-
-/**
- * @template T
- * @param {T[]} array 
- * @param {SortOpts} opts 
- * @param {Map<number, string>} colorMap - HTML/CSS colors for indices, or
- *  blank for white.
- */
-/*async function visualize (array, opts, colorMap) {
-
-}*/
-
-
-
-
 
 module.exports = { isSorted, getPermutations, fallbackSort, defaultOpts, cleanOpts }
